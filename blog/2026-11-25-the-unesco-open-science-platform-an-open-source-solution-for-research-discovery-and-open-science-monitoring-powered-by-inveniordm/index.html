@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="invenio, library, framework, ils, research, data, multimedia, ir, institutional, repository, cern, foss, open, software, model, search, workflows, marc, marc21, python, api, doi, json, oai-pmh, orcid, openaire, rest, zenodo, cds, flask">
+    <meta name="generator" content="Eleventy v3.1.2">
+    <title>The UNESCO Open Science Platform: an open-source solution for research discovery and open science monitoring powered by InvenioRDM - inveniosoftware.org</title>
+    <meta property="og:title" content="The UNESCO Open Science Platform: an open-source solution for research discovery and open science monitoring powered by InvenioRDM">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="">
+    <meta property="og:url" content="/blog/2026-11-25-the-unesco-open-science-platform-an-open-source-solution-for-research-discovery-and-open-science-monitoring-powered-by-inveniordm/">
+    <meta property="og:site_name" content="Invenio">
+    <meta property="og:description" content="Powering Open Science">
+    <link rel="icon" href="/assets/images/favicon.ico">
+    <link rel="canonical" href="/blog/2026-11-25-the-unesco-open-science-platform-an-open-source-solution-for-research-discovery-and-open-science-monitoring-powered-by-inveniordm/">
+    <link rel="alternate" type="application/atom+xml" title="Invenio Blog Feed" href="/feed.xml">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600|Oswald|Source+Code+Pro:400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
+  </head>
+  <body>
+    
+<section class="header-section ">
+  <div class="cover-image">
+    
+<header class="header-nav">
+  <nav class="navbar navbar-fixed-top invenio-navbar">
+    <div class="container">
+      <!-- Brand and toggle get grouped for better mobile display -->
+      <div class="navbar-header">
+        <button class="navbar-toggle collapsed" type="button" data-toggle="collapse" data-target="#inv-navbar-collapse" aria-controls="inv-navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+        <a href="/" class="navbar-brand">
+          <img src="/assets/images/logo-invenio-white.svg" alt="Invenio logo" title="Invenio logo" class="icon-contact">
+        </a>
+      </div>
+
+      <!-- Collect the nav links, forms, and other content for toggling -->
+      <div class="collapse navbar-collapse" id="inv-navbar-collapse">
+        <ul class="nav navbar-nav navbar-right">
+
+            
+            
+
+            
+            
+            
+            
+            
+              <li><a href="/">Home</a></li>
+            
+
+            
+            
+
+            
+            
+            
+            
+            
+              <li class="dropdown-submenu">
+                <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                  <span class="nav-label">Products</span>
+                  <span class="caret"></span>
+                </a>
+                <ul class="dropdown-menu">
+                  
+                    <li><a href="/products/rdm/">InvenioRDM</a></li>
+                  
+                    <li><a href="/products/ils/">InvenioILS</a></li>
+                  
+                    <li><a href="/products/framework/">Invenio Framework</a></li>
+                  
+                </ul>
+              </li>
+            
+
+            
+            
+
+            
+            
+            
+            
+            
+              <li><a href="/showcase/">Showcase</a></li>
+            
+
+            
+            
+
+            
+            
+            
+            
+            
+              <li class="dropdown-submenu">
+                <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                  <span class="nav-label">Community</span>
+                  <span class="caret"></span>
+                </a>
+                <ul class="dropdown-menu">
+                  
+                    <li><a href="/getinvolved/">Get Involved</a></li>
+                  
+                    <li><a href="/events/">Events & Training</a></li>
+                  
+                    <li><a href="/support/">Hosting & Support</a></li>
+                  
+                    <li><a href="/governance/">Governance</a></li>
+                  
+                    <li><a href="/maintainers/">Maintainers</a></li>
+                  
+                    <li><a href="/people/">People</a></li>
+                  
+                </ul>
+              </li>
+            
+
+            
+            
+
+            
+            
+            
+            
+            
+              <li><a href="/documentation/">Docs</a></li>
+            
+
+            
+            
+
+            
+            
+            
+            
+            
+              <li><a class="active-menu" href="/blog/">Blog</a></li>
+            
+
+            
+            
+
+            
+            
+            
+            
+            
+              <li><a href="https://invenio-talk.web.cern.ch/">Talk</a></li>
+            
+
+            
+            
+
+            
+            
+            
+            
+            
+              <li><a href="/about/">About</a></li>
+            
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+    <div class="container">
+      <div class="row centered">
+        <div class="col-12">
+          
+          <div class="header-section-title">
+            
+            <h1>Invenio Blog</h1>
+            <p class="sub-title">Follow news and updates from the Invenio community</p>
+            
+          </div>
+          
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+
+    <main tabindex="-1" id="main-content">
+    
+<section id="blog-post-content-section" class="section-content-light-bg">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-8 col-xs-12 block-center">
+          <div class="blog-back-button">
+  <a href="/blog">Back</a>
+</div>
+<div class="blog-post blog-post-frame">
+  <header class="post-header">
+    <h2 class="post-title">The UNESCO Open Science Platform: an open-source solution for research discovery and open science monitoring powered by InvenioRDM</h2>
+    <div class="post-meta">
+      <i class="fa fa-users text-muted"></i>
+      <span class="author">Hanna Shmagun, Massimo Baldassarre, Evelyn Munoz</span>
+      <i class="fa fa-calendar text-muted"></i>
+      <span>Nov 25, 2026</span>
+      <i class="fa fa-tags text-muted"></i>
+      <span><span class="label label-primary label-tag">InvenioRDM</span><span class="label label-primary label-tag">Showcase</span></span>
+      <div class="pt-4"> 
+        <i class="fa fa-external-link text-muted"></i>
+        <a href="https://doi.org/10.63517/0smyx-qsx25" target="_blank" rel="noopener noreferrer">https://doi.org/10.63517/0smyx-qsx25</a>
+      </div>
+    </div>
+  </header>
+  <article class="post-content">
+    <p><img src="/assets/images/blog-posts/2026-11-24-UNESCO.jpg" alt="UNESCO Open Science Platform homepage"></p>
+<p>The <a href="https://open-science.unesco.org/">UNESCO Open Science Platform</a> has been developed using open-source technologies, with InvenioRDM at its core, and includes customisations to support three main functions: (i) discovering research outputs from UNESCO's science programmes, awards and fellowship initiatives, with detailed metadata; (ii) presenting curated research highlights and plain-language summaries that translate findings from this collection of research outputs into actionable insights for policymakers and non-specialist audiences; and (iii) monitoring global progress in implementing the 2021 UNESCO Recommendation on Open Science, using the interactive dashboard that present quantitative and qualitative survey data collected through UNESCO's first consultation on implementation of the Recommendation.</p>
+<p>These functions are supported by two distinct technical stacks. While the first two functions are primarily supported by InvenioRDM, the third, the open science dashboard, relies on a separate technical stack comprising Drupal for survey data management and OpenSearch for indexing and searching survey responses.</p>
+<p>The platform's hosting infrastructure comprises two Ubuntu 24.04 Linux servers, one for development and one for production, both using K3s, a lightweight Kubernetes distribution, to orchestrate the platform's containerised application components and supporting services.</p>
+<h2>Research discovery portal powered by InvenioRDM</h2>
+<p>InvenioRDM provides the foundation for managing and searching bibliographic metadata for a curated collection of research outputs identified through a targeted Lens.org search and enriched with additional metadata.</p>
+<p>A dedicated workflow, consisting of a set of data pipelines implemented in the Dataiku platform, imports publication metadata from Lens.org into a dedicated data model, from which the records are subsequently transferred to InvenioRDM. The workflow reads records from a Lens.org JSON export file, maps their metadata to InvenioRDM's metadata schema, including required core bibliographic fields such as title, authors, and publication date, together with identifiers where available, and creates the corresponding records through the InvenioRDM REST API. The imported records also include additional metadata from Lens.org, such as funding details and citations from academic literature and patents. The InvenioRDM-based research discovery portal is further customised for UNESCO's requirements through additional metadata fields, including the type of UNESCO involvement and open-access status, and interface adaptations that present this information and facilitate research discovery.</p>
+<p>The research discovery portal provides metadata and links to external resources, allowing users to access full texts where available, but it does not host the full texts of the outputs it indexes.</p>
+<p><img src="/assets/images/blog-posts/2026-11-24-UNESCO-portal.jpg" alt="UNESCO Open Science Platform homepage"></p>
+<h2>Curated research highlights and plain-language summaries</h2>
+<p>The platform uses InvenioRDM's built-in content management capabilities to feature selected research highlights and plain-language summaries (PLS) on its homepage. PLS cards direct users to dedicated static landing pages, purpose-built for the platform using customised HTML/Jinja2 templates and frontend assets, including stylesheets and static images. Each PLS landing page provides a link to the corresponding publication record in the research discovery portal, where users can explore bibliographic metadata and follow the link to the original publication.</p>
+<h2>Open science dashboard</h2>
+<p>The dashboard draws on information submitted by UNESCO Member States through UNESCO's consultation on the implementation of the 2021 Recommendation on Open Science. These submissions provide the quantitative and qualitative data used to develop indicators for assessing progress in implementing the Recommendation.</p>
+<p>The survey data are managed in a separate headless Drupal 11 content management system. Drupal uses custom entities to store and organise survey responses and provides REST/JSON API endpoints for retrieving country information, survey questions and responses. These endpoints enable the dashboard application to retrieve survey data from Drupal for processing and visualisation.</p>
+<p>Survey responses are also indexed in OpenSearch to support search and retrieval. A dedicated search API endpoint queries the index and returns matching responses to the dashboard application in paginated results.</p>
+<h2>Further information</h2>
+<ul>
+<li><a href="https://www.unesco.org/en/articles/launch-unesco-open-science-platform?hub=686">Platform overview</a></li>
+<li><a href="https://github.com/unesco/open-sciences/">Open-source code on GitHub</a></li>
+<li><a href="https://archive.softwareheritage.org/swh:1:dir:9b8421192f4f503bdd4ceaf9e0cdc7ec42c63d91;origin=https://github.com/unesco/open-sciences;visit=swh:1:snp:e0a2b9fb002f78e843f8dece9d0f3a72ea69fa4c;anchor=swh:1:rev:77349c41a0eec63acb799f17ba81ea2fb14a84f6">Preservation of the open-source code in Software Heritage</a></li>
+<li><a href="https://github.com/unesco/open-sciences/blob/main/docs/pdf/documentation.pdf">Technical documentation</a></li>
+</ul>
+
+  </article>
+</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    </main>
+
+    <footer>
+  <!-- hero footer -->
+  <div class="contact-section section-content-dark-bg">
+    <div class="container">
+      <div class="row">
+        <!-- first col -->
+        <div class="col-md-6 footer-logo-centered">
+          <a href="/">
+            <img src="/assets/images/logo-invenio-white.svg" alt="Invenio logo" title="Invenio logo" class="icon-contact">
+          </a>
+        </div>
+        <!-- second col -->
+        <div class="col-md-2">
+          <h3 class="contact-title">Products</h3>
+          <table class="contact-list">
+            <tbody>
+              <tr>
+                <td><a href="/products/rdm/">InvenioRDM</a></td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="/products/ils/">InvenioILS</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="/products/framework/">Invenio Framework</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="/#products">Get Started</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="/showcase/">Examples</a>
+                </td>
+              </tr>
+              <tr>
+                <td><a href="/about/">About</a></td>
+              </tr>
+              <tr>
+                <td><a href="/about#logos">Logos</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <!-- third col -->
+        <div class="col-md-2">
+          <h3 class="contact-title">Community</h3>
+          <table class="contact-list">
+            <tbody>
+              <tr>
+                <td><a href="/products/rdm/roadmap/">Roadmap</a></td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="/getinvolved/">Get Involved</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="/events/">Events & Training</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="/support/">Hosting & Support</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="/governance/">Governance</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="/people/">People</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <!-- fourth col -->
+        <div class="col-md-2">
+          <h3 class="contact-title">Keep in touch</h3>
+          <table class="contact-list">
+            <tbody>
+              <tr>
+                <td>
+                  <a href="https://github.com/inveniosoftware">GitHub</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="https://discord.gg/8qatqBC">Chatroom</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="https://invenio-talk.web.cern.ch">Talk</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="https://newsletter.inveniosoftware.org/subscription/form">Newsletter</a>
+                </td>
+              </tr>
+              <tr>
+                <td><a href="/feed.xml">Blog Feed</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- /end hero footer -->
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12 centered">
+          <span>Copyright &copy; 2016-2026 CERN &amp; contributors. Icons by <a href="http://fontawesome.io/">Font Awesome</a> and <a href="https://icons8.com/">Icons8</a>. Text is licensed under Creative Commons Attribution 4.0 International.<br>
+        </span></div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+    <!-- Matomo -->
+<script>
+    var _paq = window._paq = window._paq || [];
+    /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+    _paq.push(['trackPageView']);
+    _paq.push(['enableLinkTracking']);
+    (function() {
+      var u="https://webanalytics.web.cern.ch/";
+      _paq.push(['setTrackerUrl', u+'matomo.php']);
+      _paq.push(['setSiteId', '233']);
+      var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+      g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+    })();
+</script>
+<!-- End Matomo Code -->
+
+
+    <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+    <script async="" defer="" src="https://buttons.github.io/buttons.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+    <script>
+      //Main navigation scroll spy for shadow
+      $(window).scroll(function() {
+        var y = $(window).scrollTop();
+        if (y > 0) {
+          $(".invenio-navbar").addClass('invenio-navbar-not-top');
+        } else {
+          $(".invenio-navbar").removeClass('invenio-navbar-not-top');
+        }
+      });
+  </script>
+  </body>
+</html>

@@ -214,6 +214,192 @@
   <header class="blog-list-item-header">
     <h3>
       
+        <a href="/blog/2025-07-22-invenio-rdm-13/">InvenioRDM v13.0 released</a>
+      
+    </h3>
+    <div class="blog-list-item-meta">
+      <div class="pt-4"> 
+        <i class="fa fa-external-link text-muted"></i>
+        <a href="https://doi.org/10.63517/921s7-pyn26" target="_blank" rel="noopener noreferrer">https://doi.org/10.63517/921s7-pyn26</a>
+      </div>
+      <i class="fa fa-users text-muted"></i>
+      <span class="author">
+        Nicola Tarocco, Alex Ioannidis, Martin Fenner, Sara Gonzales
+      </span>
+      <i class="fa fa-calendar text-muted"></i>
+      <span>Jul 29, 2025</span>
+      <div>
+        <i class="fa fa-tags text-muted"></i><span class="label label-primary">InvenioRDM</span></div>
+    </div>
+  </header>
+  <div class="blog-list-item-content">
+    <p>We are excited to announce the release of InvenioRDM <a href="https://inveniordm.docs.cern.ch/releases/v13/version-v13.0.0/">v13.0</a> on July 23, 2025! This new version brings a host of new features and improvements, building upon the strong foundation of previous releases.</p>
+<p><img src="/assets/images/blog-posts/invenio-rdm-v13.0-screenshot.jpg" alt=""></p>
+<h2>Try it</h2>
+<p>Want to try the new features in v13.0? Just head over to <a href="https://inveniordm.web.cern.ch">the demo site</a>. If you want to install it, you can follow <a href="https://inveniordm.docs.cern.ch/install/">the installation instructions</a>.</p>
+<h2>Release Notes</h2>
+<p>See the <a href="https://inveniordm.docs.cern.ch/releases/v13/version-v13.0.0/">full release notes</a> for details on all the new features, and the <a href="https://inveniordm.docs.cern.ch/releases/v13/upgrade-v13.0/">upgrade guide</a> for instructions on how to upgrade from your v12 instance to v13.</p>
+<h2>What's new?</h2>
+<p>InvenioRDM v13.0 focuses on enhancing <strong>administrative capabilities</strong>, improving <strong>community features</strong>, and introducing powerful new tools for <strong>data management and organization</strong>.
+Here are some of the <strong>major highlights</strong>, be sure to check the release notes for a comprehensive list of new features and improvements.</p>
+<h3>Communities enhancements</h3>
+<p>The Communities functionality has been significantly expanded with exciting new features:</p>
+<p><strong>Themed communities</strong></p>
+<p>Communities can now be customized with unique fonts, colors, and homepages. These themes apply to all community pages, including records and requests, allowing for a more branded and distinct user experience.</p>
+<p align="center">
+  <img src="/assets/images/blog-posts/themed-communities.png" alt="Themed communities" width="600">
+</p>
+<p><strong>Subcommunities</strong></p>
+<p>InvenioRDM v13.0 introduces hierarchical relationships between communities through subcommunities. This allows for structured organization, where records from child communities are automatically indexed in parent communities.
+A dedicated &quot;Browse&quot; page lists subcommunities and collections, providing a clear overview.</p>
+<p><strong>Collections</strong></p>
+<p>Collections are a powerful new feature enabling dynamic, query-based groupings of records that automatically update. Collections provide dedicated pages for records matching specific criteria and can be organized hierarchically by subject, resource type, funding program, or other metadata fields. This is ideal for grouping content by research disciplines, publication dates, or funding programs.</p>
+<p align="center">
+  <img src="/assets/images/blog-posts/collection-page.png" alt="Collections feature" width="600">
+</p>
+<p><strong>Curation checks</strong></p>
+<p>It is now possible to configure automated checks in your communities to provide instant feedback on draft review and record inclusion requests.
+Checks provide feedback to both the user and reviewer that submissions to your community are compliant with your curation policy.</p>
+<p align="center">
+  <img src="/assets/images/blog-posts/curation-checks-zenodo.jpg" alt="Curation checks" width="600">
+</p>
+<h3>Files uploader &amp; S3-compatible storage</h3>
+<p>The new file uploader delivers a faster, more intuitive, and modern file upload experience. It also enables advanced features such as multipart file transfers with S3-compatible storage backends.</p>
+<p align="center">
+  <img src="/assets/images/blog-posts/upload_form_uppy_files_ui.png" alt="Files uploader" width="600">
+</p>
+<h3>FAIR Signposting</h3>
+<p>With v13, you can now enable support for FAIR Signposting level 1 in addition to the automatically enabled level 2.</p>
+<h3>Sitemaps</h3>
+<p>InvenioRDM v13 introduces the automatic generation of sitemaps to help search engines and other crawlers discover and index your repository's content. Sitemaps are even automatically linked in your robots.txt.</p>
+<h3>DOIs on demand</h3>
+<p>You can now let users to choose if they need a DOI or not when uploading.</p>
+<p align="center">
+  <img src="/assets/images/blog-posts/dois-on-demand.jpg" alt="DOIs on demand" width="600">
+</p>
+<h3>New metadata fields</h3>
+<p>We have introduced new metadata fields that will allow you to capture more useful information when uploading:</p>
+<ul>
+<li>A dedicated <strong>copyright</strong> field is now available, ensuring clear and comprehensive copyright information.</li>
+<li>We've added a new <strong>Thesis</strong> set of optional metadata fields. We've also reorganized the thesis section, grouping thesis fields together.</li>
+<li>The <strong>edition</strong> field has been introduced under the <strong>Imprint</strong> set of optional metadata fields, providing a way to specify the edition of a book.</li>
+<li>A new <strong>identifiers</strong> field, composed of id and scheme, has been added to the <strong>Meeting</strong> set of optional metadata fields.</li>
+</ul>
+<h3>Dashboard: shared with you</h3>
+<p>You can now easily find records and requests shared with you.</p>
+<p align="center">
+  <img src="/assets/images/blog-posts/my-dashboard-shared-with-me.jpg" alt="Dashboard shared with you" width="600">
+</p>
+<h3>Compare revisions</h3>
+<p>A brand new compare revisions feature has been introduced, allowing administrators to audit record updates and track changes over time. This provides a transparent history of modifications, crucial for data integrity and compliance.</p>
+<p align="center">
+  <img src="/assets/images/blog-posts/records-compare-diff.png" alt="Compare revisions" width="600">
+</p>
+<h3>Audit Logs</h3>
+<p>A significant addition is audit logs, a new feature designed for tracking system activities and providing a detailed record of events accessible from the administration panel.</p>
+<h3>Jobs</h3>
+<p>This release introduces a new jobs feature, providing a comprehensive way to manage asynchronous tasks via the UI or REST API.
+Jobs are triggered via the admin UI or REST API, run using Celery, and support logging, argument validation, and result tracking.</p>
+<p align="center">
+  <img src="/assets/images/blog-posts/created-job.jpg" alt="Jobs UI" width="600">
+</p>
+<p>Jobs can be very useful to setup automatic recurrent fetching of ROR and ORCID databases or other vocabularies.</p>
+<h2>Breaking changes</h2>
+<p>Make sure to read the <a href="https://inveniordm.docs.cern.ch/releases/v13/version-v13.0.0/#breaking-changes">Breaking Changes</a> section in the release notes.</p>
+<h2>Requirements</h2>
+<p>InvenioRDM v13 requires:</p>
+<ul>
+<li>Python 3.9 (end of life October 2025), 3.11 and 3.12</li>
+<li>Node.js 18+</li>
+<li>PostgreSQL 12+</li>
+<li>OpenSearch v2.12+</li>
+</ul>
+<h2>Questions</h2>
+<p>If you have questions related to the InvenioRDM v13.0 release, don't hesitate to jump on <a href="https://discord.gg/8qatqBC">Discord</a> and ask us!</p>
+<h2>Credit</h2>
+<p>The development work of this impressive release wouldn't have been possible without the help of these great people (name or GitHub handle, alphabetically sorted):</p>
+<ul>
+<li>Adrian Moennich</li>
+<li>alejandromumo</li>
+<li>Alex Ioannidis</li>
+<li>Alzbeta Pokorna</li>
+<li>Anika Churilova</li>
+<li>Austin Sharp</li>
+<li>Brian Kelly</li>
+<li>Carlin MacKenzie</li>
+<li>Christoph Ladurner</li>
+<li>Cristian Pogolsha MBP</li>
+<li>Dan Granville</li>
+<li>David Eckhard</li>
+<li>David Glueck</li>
+<li>ducica</li>
+<li>Eduard Nitu</li>
+<li>Emil Dandanell Agerschou</li>
+<li>Eric Newman</li>
+<li>Eric Phetteplace</li>
+<li>Esteban J. G. Gabancho</li>
+<li>Fatimah Zulfiqar</li>
+<li>Felipe Carlos</li>
+<li>Florian Gantner</li>
+<li>Furkan Kalkan</li>
+<li>Guillaume Viger</li>
+<li>Hrafn Malmquist</li>
+<li>Ian W. Scott</li>
+<li>Janne Jensen</li>
+<li>Javier Romero Castro</li>
+<li>Karl Krägelin</li>
+<li>Karolina Przerwa</li>
+<li>libremente</li>
+<li>liptakpanna</li>
+<li>Martin Fenner</li>
+<li>Martin Obersteiner</li>
+<li>Matt Carson</li>
+<li>Maximilian Moser</li>
+<li>mb-wali</li>
+<li>Michael Groh</li>
+<li>Mirek Simek</li>
+<li>Miroslav Bauer</li>
+<li>mkloeppe</li>
+<li>Nicola Tarocco</li>
+<li>Pablo Panero</li>
+<li>Pablo Saiz</li>
+<li>Pablo Tamarit</li>
+<li>Panna Liptak</li>
+<li>roll</li>
+<li>Saksham Arora</li>
+<li>Sam Arbid</li>
+<li>Sarah Wiechers</li>
+<li>Tom Morrell</li>
+<li>Werner Greßhoff</li>
+<li>Will Riley</li>
+<li>Yash Lamba</li>
+<li>Zacharias Zacharodimos</li>
+</ul>
+
+  </div>
+  <div class="blog-list-item-more-link">
+    
+      <a href="/blog/2025-07-22-invenio-rdm-13/">Read More</a>
+    
+  </div>
+</div>
+
+            </div>
+            
+          
+            
+            <div class="blog-list-item col-xs-12 col-md-4">
+              
+              
+              
+              
+              
+              
+              
+              <div class="blog-list-item blog-list-item-frame">
+  <header class="blog-list-item-header">
+    <h3>
+      
         <a href="/blog/2025-03-11-march-KTH-data-repository/">KTH Data Repository: Launching an InvenioRDM-based Institutional Repository</a>
       
     </h3>
@@ -913,64 +1099,6 @@
   <div class="blog-list-item-more-link">
     
       <a href="/blog/2023-10-05-october-Prism-launch/">Read More</a>
-    
-  </div>
-</div>
-
-            </div>
-            
-          
-            
-            <div class="blog-list-item col-xs-12 col-md-4">
-              
-              
-              
-              
-              
-              
-              
-              <div class="blog-list-item blog-list-item-frame">
-  <header class="blog-list-item-header">
-    <h3>
-      
-        <a href="/blog/2023-07-07-july-OR2023/">Conference Spotlight: InvenioRDM Workshop Day at Open Repositories 2023</a>
-      
-    </h3>
-    <div class="blog-list-item-meta">
-      <div class="pt-4"> 
-        <i class="fa fa-external-link text-muted"></i>
-        <a href="https://doi.org/10.63517/26kt1-wjy94" target="_blank" rel="noopener noreferrer">https://doi.org/10.63517/26kt1-wjy94</a>
-      </div>
-      <i class="fa fa-users text-muted"></i>
-      <span class="author">
-        Sara Gonzales
-      </span>
-      <i class="fa fa-calendar text-muted"></i>
-      <span>Jul 10, 2023</span>
-      <div>
-        <i class="fa fa-tags text-muted"></i><span class="label label-primary">InvenioRDM</span><span class="label label-primary">Open Repositories</span></div>
-    </div>
-  </header>
-  <div class="blog-list-item-content">
-    <p><img src="/assets/images/blog-posts/InvenioRDM_Delegates2.jpg" alt=""></p>
-<p>Last month InvenioRDM project partners convened in Stellenbosch and Cape Town, South Africa for the 18th International <a href="https://www.conftool.net/or2023/sessions.php">Open Repositories Conference</a> (OR2023). We were thrilled to offer our second InvenioRDM workshop on the 12th of June (see our wrap-up of the first workshop: <a href="https://inveniosoftware.org/blog/2022-07-06-OR2022-spotlight/">OR2022 workshop</a>). During three eventful hours we spoke with librarians, data managers, administrators, and developers about the basics of joining the InvenioRDM project and standing up an instance. We also shared information on customizations and add-ons for those interested in the platform’s advanced capabilities.</p>
-<p>Following Nicola Tarocco’s introduction and demo of key InvenioRDM functions and features, our sessions included:</p>
-<ul>
-<li>Maximilian Moser’s presentation on customizations for his local InvenioRDM instance <a href="https://doi.org/10.5281/zenodo.8025768">TU Wien Research Data</a>, as well as a CLI command enabling very large file upload</li>
-<li>Dan Granville’s presentation on <a href="https://doi.org/10.5281/zenodo.8021740">IIIF in InvenioRDM</a>, exemplified through his work with <a href="https://data-futures.org/">Data Futures GmbH</a></li>
-<li>Guillaume Viger’s presentation on the launch of <a href="https://doi.org/10.5281/zenodo.8023551">Northwestern University’s Prism</a> instance, with a particular focus on successful migration of awkward data</li>
-<li>Matt Carson’s presentation on <a href="https://doi.org/10.5281/zenodo.8025605">InvenioRDM’s support of the FAIR principles</a>, with additional information on the platform’s support for data policy initiatives</li>
-<li>Maximilian and Guillaume’s presentation on the details of, and endless possibilities for, <a href="https://doi.org/10.5281/zenodo.8025764">deployment of InvenioRDM instances</a></li>
-<li>Zacharodimos Zacharias’ presentation on his and the CERN team’s iterative and productive efforts to achieve fast and efficient <a href="https://doi.org/10.5281/zenodo.8023567">data migration</a> as a test for Zenodo’s move to InvenioRDM later this year.</li>
-</ul>
-<p>The workshop attendees were engaged, brought great questions, and gave us much food for thought. Our conversations with potential new partners were so extensive that we were not able to include all planned presentations! Be on the lookout for future blog posts containing this bonus content.</p>
-<p>But wait, there’s more! InvenioRDM’s OR2023 representation included Nicola’s fantastic lightning talk on behalf of InvenioRDM in the annual <a href="https://doi.org/10.5281/zenodo.8121201">Repository Rodeo</a>. In addition, Maximilian Moser and David Eckhard of TU Graz presented their work on a communication protocol to connect <a href="https://doi.org/10.5281/zenodo.8054753">machine-actionable DMPs with InvenioRDM</a>, and Zacharodimos Zacharias presented on <a href="https://doi.org/10.5281/zenodo.8074996">InvenioRDM’s mature integration</a> with <a href="https://ror.org/">ROR</a> (the Research Organization Registry).</p>
-<p>All of the InvenioRDM Workshop Day presentations are now available for download from <a href="https://zenodo.org/communities/inveniordm-workshop-2023/?page=1&amp;size=20">Zenodo</a>. We hope to host another InvenioRDM workshop at the <a href="https://or2024.openrepositories.org/">19th Annual Open Repositories Conference</a> June 3-6th, 2024 in Gothenburg, Sweden. If we’ve missed you at our previous two workshops, we hope to see you there!</p>
-
-  </div>
-  <div class="blog-list-item-more-link">
-    
-      <a href="/blog/2023-07-07-july-OR2023/">Read More</a>
     
   </div>
 </div>

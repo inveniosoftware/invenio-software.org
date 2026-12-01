@@ -4,11 +4,52 @@
   <subtitle>Follow news and updates from the Invenio community</subtitle>
   <link href="https://inveniosoftware.org/feed.xml" rel="self" />
   <link href="https://inveniosoftware.org/blog/" />
-  <updated>2026-08-07T00:00:00Z</updated>
+  <updated>2026-11-25T00:00:00Z</updated>
   <id>https://inveniosoftware.org/blog/</id>
   <author>
     <name>Invenio Software</name>
   </author>
+  <entry>
+    <title>The UNESCO Open Science Platform: an open-source solution for research discovery and open science monitoring powered by InvenioRDM</title>
+    <link href="https://inveniosoftware.org/blog/2026-11-25-the-unesco-open-science-platform-an-open-source-solution-for-research-discovery-and-open-science-monitoring-powered-by-inveniordm/" />
+    <updated>2026-11-25T00:00:00Z</updated>
+    <published>2026-11-25T00:00:00Z</published>
+    <author>
+      <name>Hanna Shmagun</name><uri>https://orcid.org/0000-0001-6271-2976</uri>
+    </author>
+    <author>
+      <name>Massimo Baldassarre</name>
+    </author>
+    <author>
+      <name>Evelyn Munoz</name>
+    </author>
+    <category term="InvenioRDM" />
+    <category term="Showcase" />
+    <id>https://doi.org/10.63517/0smyx-qsx25</id>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://inveniosoftware.org/assets/images/blog-posts/2026-11-24-UNESCO.jpg&quot; alt=&quot;UNESCO Open Science Platform homepage&quot;&gt;&lt;/p&gt;
+&lt;p&gt;The &lt;a href=&quot;https://open-science.unesco.org/&quot;&gt;UNESCO Open Science Platform&lt;/a&gt; has been developed using open-source technologies, with InvenioRDM at its core, and includes customisations to support three main functions: (i) discovering research outputs from UNESCO&#39;s science programmes, awards and fellowship initiatives, with detailed metadata; (ii) presenting curated research highlights and plain-language summaries that translate findings from this collection of research outputs into actionable insights for policymakers and non-specialist audiences; and (iii) monitoring global progress in implementing the 2021 UNESCO Recommendation on Open Science, using the interactive dashboard that present quantitative and qualitative survey data collected through UNESCO&#39;s first consultation on implementation of the Recommendation.&lt;/p&gt;
+&lt;p&gt;These functions are supported by two distinct technical stacks. While the first two functions are primarily supported by InvenioRDM, the third, the open science dashboard, relies on a separate technical stack comprising Drupal for survey data management and OpenSearch for indexing and searching survey responses.&lt;/p&gt;
+&lt;p&gt;The platform&#39;s hosting infrastructure comprises two Ubuntu 24.04 Linux servers, one for development and one for production, both using K3s, a lightweight Kubernetes distribution, to orchestrate the platform&#39;s containerised application components and supporting services.&lt;/p&gt;
+&lt;h2&gt;Research discovery portal powered by InvenioRDM&lt;/h2&gt;
+&lt;p&gt;InvenioRDM provides the foundation for managing and searching bibliographic metadata for a curated collection of research outputs identified through a targeted Lens.org search and enriched with additional metadata.&lt;/p&gt;
+&lt;p&gt;A dedicated workflow, consisting of a set of data pipelines implemented in the Dataiku platform, imports publication metadata from Lens.org into a dedicated data model, from which the records are subsequently transferred to InvenioRDM. The workflow reads records from a Lens.org JSON export file, maps their metadata to InvenioRDM&#39;s metadata schema, including required core bibliographic fields such as title, authors, and publication date, together with identifiers where available, and creates the corresponding records through the InvenioRDM REST API. The imported records also include additional metadata from Lens.org, such as funding details and citations from academic literature and patents. The InvenioRDM-based research discovery portal is further customised for UNESCO&#39;s requirements through additional metadata fields, including the type of UNESCO involvement and open-access status, and interface adaptations that present this information and facilitate research discovery.&lt;/p&gt;
+&lt;p&gt;The research discovery portal provides metadata and links to external resources, allowing users to access full texts where available, but it does not host the full texts of the outputs it indexes.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://inveniosoftware.org/assets/images/blog-posts/2026-11-24-UNESCO-portal.jpg&quot; alt=&quot;UNESCO Open Science Platform homepage&quot;&gt;&lt;/p&gt;
+&lt;h2&gt;Curated research highlights and plain-language summaries&lt;/h2&gt;
+&lt;p&gt;The platform uses InvenioRDM&#39;s built-in content management capabilities to feature selected research highlights and plain-language summaries (PLS) on its homepage. PLS cards direct users to dedicated static landing pages, purpose-built for the platform using customised HTML/Jinja2 templates and frontend assets, including stylesheets and static images. Each PLS landing page provides a link to the corresponding publication record in the research discovery portal, where users can explore bibliographic metadata and follow the link to the original publication.&lt;/p&gt;
+&lt;h2&gt;Open science dashboard&lt;/h2&gt;
+&lt;p&gt;The dashboard draws on information submitted by UNESCO Member States through UNESCO&#39;s consultation on the implementation of the 2021 Recommendation on Open Science. These submissions provide the quantitative and qualitative data used to develop indicators for assessing progress in implementing the Recommendation.&lt;/p&gt;
+&lt;p&gt;The survey data are managed in a separate headless Drupal 11 content management system. Drupal uses custom entities to store and organise survey responses and provides REST/JSON API endpoints for retrieving country information, survey questions and responses. These endpoints enable the dashboard application to retrieve survey data from Drupal for processing and visualisation.&lt;/p&gt;
+&lt;p&gt;Survey responses are also indexed in OpenSearch to support search and retrieval. A dedicated search API endpoint queries the index and returns matching responses to the dashboard application in paginated results.&lt;/p&gt;
+&lt;h2&gt;Further information&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.unesco.org/en/articles/launch-unesco-open-science-platform?hub=686&quot;&gt;Platform overview&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/unesco/open-sciences/&quot;&gt;Open-source code on GitHub&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://archive.softwareheritage.org/swh:1:dir:9b8421192f4f503bdd4ceaf9e0cdc7ec42c63d91;origin=https://github.com/unesco/open-sciences;visit=swh:1:snp:e0a2b9fb002f78e843f8dece9d0f3a72ea69fa4c;anchor=swh:1:rev:77349c41a0eec63acb799f17ba81ea2fb14a84f6&quot;&gt;Preservation of the open-source code in Software Heritage&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/unesco/open-sciences/blob/main/docs/pdf/documentation.pdf&quot;&gt;Technical documentation&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+  </entry>
   <entry>
     <title>InvenioRDM v14.0 released</title>
     <link href="https://inveniosoftware.org/blog/2026-08-07-invenio-rdm-14/" />
