@@ -210,17 +210,78 @@
         <div class="blog-top blog-top-frame">
   <header class="blog-top-header">
     <h2>
-      <a href="/blog/2026-11-25-the-unesco-open-science-platform-an-open-source-solution-for-research-discovery-and-open-science-monitoring-powered-by-inveniordm/">The UNESCO Open Science Platform: an open-source solution for research discovery and open science monitoring powered by InvenioRDM</a>
+      <a href="/blog/2026-12-09-publication-workflow-gitlab-inveniordm/">Automated publication workflow from GitLab to InvenioRDM</a>
     </h2>
     <p class="blog-list-item-meta">
       <i class="fa fa-external-link text-muted"></i>
-      <a href="https://doi.org/10.63517/0smyx-qsx25" target="_blank" rel="noopener noreferrer" class="pr-5">https://doi.org/10.63517/0smyx-qsx25</a>
+      <a href="https://doi.org/10.63517/8g1jw-ex255" target="_blank" rel="noopener noreferrer" class="pr-5">https://doi.org/10.63517/8g1jw-ex255</a>
       <i class="fa fa-user text-muted"></i>
+      <span class="author">
+        
+      </span>
+      <i class="fa fa-calendar text-muted"></i>
+      <span>Dec 9, 2026</span><span class="label label-primary label-tag">InvenioRDM</span><span class="label label-primary label-tag">ShowCase</span></p>
+  </header>
+  <div class="blog-list-item-content">
+    <p><img src="/assets/images/blog-posts/2026-12-09_GitLab-Header.png" alt="Project information in GitLab"></p>
+<p>The NFDI consortium DataPLANT uses InvenioRDM for the automated publication of research data. DataPLANT focuses on the automated processing of research data; thanks to the interfaces provided by InvenioRDM, data flows can be established that originate from Git  repositories.</p>
+<h2>The project</h2>
+<p>The connection to GitLab is exemplified by the research project &quot;QUINOA DIVERSITY – Quinoa Phenotypic and Genotypic Diversity for Yield and Composition.&quot; In this repository, a data template is used to collect and curate raw data from field studies over time.</p>
+<p><img src="/assets/images/blog-posts/2026-12-09_Data-overview.png" alt="Data overview"></p>
+<p>One of Git’s core features is tracking changes in chains of strings. Originating from software development, this is a key factor in the success of open-source projects such as Linux. It allows for the meticulous tracking of who contributed what to a project, and when. This requirement applies analogously to research data, which must be handled according to good scientific practice. GitLab is one implementation for this versioning solution that can be operated using an institution's own resources. It features a web interface with additional functions that allows tasks to be distributed and further automated using tags.</p>
+<p>In the case of the &quot;QUINOA DIVERSITY&quot; project, a tag was used to document in a machine-readable format whether a data collection has been curated and is therefore suitable for publication. A script stored in the repository evaluates this tag and uses it as a trigger for an  automated transfer. This automated processing is referred to by GitLab as &quot;CI/CD,&quot; which stands for &quot;continuous integration / continuous development.&quot; This feature also originates from the world of software development. With such automated test and deployment processes, software  packages can be rolled out from Git repositories.</p>
+<p>In the case of &quot;QUINOA DIVERSITY,&quot; however, it is not a piece of software being pushed to production, but rather a data package that is checked for consistency via automated tests and transferred to FreiData. There, the package is received via the API along with metadata, which are then used to create a record in <a href="https://freidata.uni-freiburg.de/">FreiData</a>. Manual entry in FreiData is therefore no longer necessary, as this process is completed during curation in the Git repository. Once a dataset prepared in this manner is complete and syntactically correct in FreiData, the data transfer  concludes with the registration of a DOI.</p>
+<h2>Workflow control via GitLab tags</h2>
+<p>For researchers, the advantage of such a publication process is that they can use GitLab for data acquisition and trigger the publication simply by attributing a tag. Every step is documented in GitLab. This procedure, developed within DataPLANT, is to be adopted by the University of Freiburg, which also operates a GitLab instance on its own resources and provides a publication platform for research data via FreiData.</p>
+<p>In the case of the &quot;QUINOA DIVERSITY&quot; project presented here, the dataset is used in a paper that has been published in parallel under the DOI: https://doi.org/10.3390/plants11030323.</p>
+<p>The University of Freiburg's goal is to utilize this publication pathway to maintain raw data—from the initial acquisition (see the reproducibility of individual steps in Git) to the final publication on FreiData—as immutable data objects within a transparent data flow. This fulfills the commitment to Freiburg's Open Science Policy to provide researchers at the university with the open science-supporting services.</p>
+<p>InvenioRDM is a crucial component of this publication process.</p>
+
+  </div>
+  <div class="blog-top-more-link">
+    <a href="/blog/2026-12-09-publication-workflow-gitlab-inveniordm/">Read More</a>
+  </div>`
+</div>
+
+      </div>
+    </div>
+    
+    <div class="row">
+      <div class="col-md-12 col-xs-12 block-center">
+        <div class="blog-post-list">
+          
+            
+          
+            
+            <div class="blog-list-item col-xs-12 col-md-4">
+              
+              
+              
+              
+              
+              
+              
+              <div class="blog-list-item blog-list-item-frame">
+  <header class="blog-list-item-header">
+    <h3>
+      
+        <a href="/blog/2026-11-25-the-unesco-open-science-platform-an-open-source-solution-for-research-discovery-and-open-science-monitoring-powered-by-inveniordm/">The UNESCO Open Science Platform: an open-source solution for research discovery and open science monitoring powered by InvenioRDM</a>
+      
+    </h3>
+    <div class="blog-list-item-meta">
+      <div class="pt-4"> 
+        <i class="fa fa-external-link text-muted"></i>
+        <a href="https://doi.org/10.63517/0smyx-qsx25" target="_blank" rel="noopener noreferrer">https://doi.org/10.63517/0smyx-qsx25</a>
+      </div>
+      <i class="fa fa-users text-muted"></i>
       <span class="author">
         Hanna Shmagun, Massimo Baldassarre, Evelyn Munoz
       </span>
       <i class="fa fa-calendar text-muted"></i>
-      <span>Nov 25, 2026</span><span class="label label-primary label-tag">InvenioRDM</span><span class="label label-primary label-tag">Showcase</span></p>
+      <span>Nov 25, 2026</span>
+      <div>
+        <i class="fa fa-tags text-muted"></i><span class="label label-primary">InvenioRDM</span><span class="label label-primary">Showcase</span></div>
+    </div>
   </header>
   <div class="blog-list-item-content">
     <p><img src="/assets/images/blog-posts/2026-11-24-UNESCO.jpg" alt="UNESCO Open Science Platform homepage"></p>
@@ -247,18 +308,14 @@
 </ul>
 
   </div>
-  <div class="blog-top-more-link">
-    <a href="/blog/2026-11-25-the-unesco-open-science-platform-an-open-source-solution-for-research-discovery-and-open-science-monitoring-powered-by-inveniordm/">Read More</a>
-  </div>`
+  <div class="blog-list-item-more-link">
+    
+      <a href="/blog/2026-11-25-the-unesco-open-science-platform-an-open-source-solution-for-research-discovery-and-open-science-monitoring-powered-by-inveniordm/">Read More</a>
+    
+  </div>
 </div>
 
-      </div>
-    </div>
-    
-    <div class="row">
-      <div class="col-md-12 col-xs-12 block-center">
-        <div class="blog-post-list">
-          
+            </div>
             
           
             
@@ -948,96 +1005,6 @@ at <a href="mailto:forschungsdaten@uni-muenster.de">forschungsdaten@uni-muenster
   <div class="blog-list-item-more-link">
     
       <a href="/blog/2025-10-15-datasafe-uni-muenster.md/">Read More</a>
-    
-  </div>
-</div>
-
-            </div>
-            
-          
-            
-            <div class="blog-list-item col-xs-12 col-md-4">
-              
-              
-              
-              
-              
-              
-              
-              <div class="blog-list-item blog-list-item-frame">
-  <header class="blog-list-item-header">
-    <h3>
-      
-        <a href="/blog/2025-07-25-OR2025_BAOBAB/">Ensuring the Future of Digital Repositories in West and Central Africa: A Case Study on BAOBAB and Sustainable Repository Development</a>
-      
-    </h3>
-    <div class="blog-list-item-meta">
-      <div class="pt-4"> 
-        <i class="fa fa-external-link text-muted"></i>
-        <a href="https://doi.org/10.63517/s0p8t-3vw26" target="_blank" rel="noopener noreferrer">https://doi.org/10.63517/s0p8t-3vw26</a>
-      </div>
-      <i class="fa fa-users text-muted"></i>
-      <span class="author">
-        Sefakor Ankora
-      </span>
-      <i class="fa fa-calendar text-muted"></i>
-      <span>Aug 11, 2025</span>
-      <div>
-        <i class="fa fa-tags text-muted"></i><span class="label label-primary">InvenioRDM</span><span class="label label-primary">Open Repositories</span><span class="label label-primary">Showcase</span></div>
-    </div>
-  </header>
-  <div class="blog-list-item-content">
-    <p><img src="/assets/images/blog-posts/BalmeLibrary.jpg" alt=""></p>
-<p>In today’s rapidly digitizing research landscape, the ability to preserve and share knowledge openly is not just a technological challenge, it’s a matter of equity and innovation. Yet, across much of West and Central Africa, many institutions still struggle with inadequate infrastructure for digital preservation. As I shared at a recent <a href="https://doi.org/10.5281/zenodo.15758380">OR2025 session</a>, this is where <a href="%5Bhttps:/baobab.wacren.net">BAOBAB</a> comes in.</p>
-<h3>Why Repositories Matter</h3>
-<p>Open Access repositories are critical tools for fueling collaboration, driving innovation, and reducing information inequality. But for many African universities and research centers, significant barriers, from unreliable digital systems to a lack of preservation strategies, hinder their ability to contribute to and benefit from the global research ecosystem.</p>
-<p><img src="/assets/images/blog-posts/BAOBAB_Service_Network.png" alt=""></p>
-<h3>Introducing BAOBAB</h3>
-<p>Launched in 2024 by <a href="https://wacren.net">WACREN</a>, the West and Central African Research and Education Network, BAOBAB is an InvenioRDM-based regional repository service designed to close these gaps. As of now, it supports more than 14 institutions across 8 countries, including public universities, research councils, and technical institutes. What sets BAOBAB apart is its ability to offer a centralized infrastructure while preserving local institutional autonomy, a model that ensures scalability without sacrificing ownership.</p>
-<h3>Tackling the Challenges</h3>
-<p>Before BAOBAB, institutions operated in silos. Many lacked reliable backup systems, and technical capacity varied widely. This often led to duplicated efforts and even loss of valuable data. BAOBAB’s shared, cloud-based platform reduces the technical burden for individual institutions, while a community-driven governance model ensures the service evolves with user needs.</p>
-<h3>What’s Inside the Repository?</h3>
-<p>BAOBAB has quickly become a treasure trove of African research. From PhD theses and conference papers to datasets, the repository ensures materials are enriched with multilingual metadata and accessible through persistent identifiers. That last point is key.</p>
-<h3>Why ARKs?</h3>
-<p>BAOBAB adopts ARKs (Archival Resource Keys) as its persistent identifier system. Why? Because they’re:</p>
-<ul>
-<li>Cost-effective and flexible</li>
-<li>Free from vendor lock-in</li>
-<li>Interoperable with existing and future PID systems</li>
-</ul>
-<p>Each item in BAOBAB automatically receives an ARK, ensuring it can be reliably found and cited over the long term.</p>
-<p><img src="/assets/images/blog-posts/Digital_Preservation_Lifecycle.png" alt=""></p>
-<h3>Building for the Long Run</h3>
-<p>But identifiers alone don’t guarantee preservation. BAOBAB is developing a comprehensive digital preservation strategy, including:</p>
-<ul>
-<li>A formal preservation policy</li>
-<li>Offsite backup strategies</li>
-<li>Regular file fixity checks</li>
-<li>Compliance with international metadata standards</li>
-</ul>
-<p>These efforts aim to make the repository resilient, even in the face of funding or infrastructure challenges.</p>
-<h3>Learning from Global Peers</h3>
-<p>BAOBAB didn’t start from scratch. It was inspired by global leaders in repository development, including:</p>
-<ul>
-<li>LA Referencia in Latin America</li>
-<li>HAL in France</li>
-<li>The Africa Open Science Platform</li>
-</ul>
-<p>These models were carefully studied and adapted to local realities—proving that global solutions can be tailored to local contexts.</p>
-<h3>Measurable Impact</h3>
-<p>Since its launch, BAOBAB has archived over 408 documents, reduced duplication across participating institutions, and improved the visibility of African research on a regional and international scale. That’s not just a technical win, it’s a step toward equity.</p>
-<h3>A Blueprint for the Continent</h3>
-<p>BAOBAB is more than a platform, it’s a blueprint for sustainable repository development across the continent. It shows that with thoughtful design, community involvement, and the right infrastructure, even resource-constrained regions can lead in Open Access.</p>
-<p><img src="/assets/images/blog-posts/Sustainability_Accessibility_Preservation.png" alt=""></p>
-<h3>Final Thoughts</h3>
-<p>Sustainable, equitable, and locally owned repositories aren’t just possible, they’re essential. BAOBAB’s success offers hope and a roadmap for other regions aiming to strengthen their research infrastructure. At WACREN, we believe the future of African research lies in collaboration, openness, and resilience.</p>
-<p>Let’s build it together.</p>
-<p><img src="/assets/images/blog-posts/BAOBAB_Logo.png" alt=""></p>
-
-  </div>
-  <div class="blog-list-item-more-link">
-    
-      <a href="/blog/2025-07-25-OR2025_BAOBAB/">Read More</a>
     
   </div>
 </div>

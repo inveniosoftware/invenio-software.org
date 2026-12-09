@@ -4,11 +4,37 @@
   <subtitle>Follow news and updates from the Invenio community</subtitle>
   <link href="https://inveniosoftware.org/feed.xml" rel="self" />
   <link href="https://inveniosoftware.org/blog/" />
-  <updated>2026-11-25T00:00:00Z</updated>
+  <updated>2026-12-09T00:00:00Z</updated>
   <id>https://inveniosoftware.org/blog/</id>
   <author>
     <name>Invenio Software</name>
   </author>
+  <entry>
+    <title>Automated publication workflow from GitLab to InvenioRDM</title>
+    <link href="https://inveniosoftware.org/blog/2026-12-09-publication-workflow-gitlab-inveniordm/" />
+    <updated>2026-12-09T00:00:00Z</updated>
+    <published>2026-12-09T00:00:00Z</published>
+    <author>
+      <name>JanLeendertse</name>
+    </author>
+    <category term="InvenioRDM" />
+    <category term="ShowCase" />
+    <id>https://doi.org/10.63517/8g1jw-ex255</id>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://inveniosoftware.org/assets/images/blog-posts/2026-12-09_GitLab-Header.png&quot; alt=&quot;Project information in GitLab&quot;&gt;&lt;/p&gt;
+&lt;p&gt;The NFDI consortium DataPLANT uses InvenioRDM for the automated publication of research data. DataPLANT focuses on the automated processing of research data; thanks to the interfaces provided by InvenioRDM, data flows can be established that originate from Git  repositories.&lt;/p&gt;
+&lt;h2&gt;The project&lt;/h2&gt;
+&lt;p&gt;The connection to GitLab is exemplified by the research project &amp;quot;QUINOA DIVERSITY – Quinoa Phenotypic and Genotypic Diversity for Yield and Composition.&amp;quot; In this repository, a data template is used to collect and curate raw data from field studies over time.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&quot;https://inveniosoftware.org/assets/images/blog-posts/2026-12-09_Data-overview.png&quot; alt=&quot;Data overview&quot;&gt;&lt;/p&gt;
+&lt;p&gt;One of Git’s core features is tracking changes in chains of strings. Originating from software development, this is a key factor in the success of open-source projects such as Linux. It allows for the meticulous tracking of who contributed what to a project, and when. This requirement applies analogously to research data, which must be handled according to good scientific practice. GitLab is one implementation for this versioning solution that can be operated using an institution&#39;s own resources. It features a web interface with additional functions that allows tasks to be distributed and further automated using tags.&lt;/p&gt;
+&lt;p&gt;In the case of the &amp;quot;QUINOA DIVERSITY&amp;quot; project, a tag was used to document in a machine-readable format whether a data collection has been curated and is therefore suitable for publication. A script stored in the repository evaluates this tag and uses it as a trigger for an  automated transfer. This automated processing is referred to by GitLab as &amp;quot;CI/CD,&amp;quot; which stands for &amp;quot;continuous integration / continuous development.&amp;quot; This feature also originates from the world of software development. With such automated test and deployment processes, software  packages can be rolled out from Git repositories.&lt;/p&gt;
+&lt;p&gt;In the case of &amp;quot;QUINOA DIVERSITY,&amp;quot; however, it is not a piece of software being pushed to production, but rather a data package that is checked for consistency via automated tests and transferred to FreiData. There, the package is received via the API along with metadata, which are then used to create a record in &lt;a href=&quot;https://freidata.uni-freiburg.de/&quot;&gt;FreiData&lt;/a&gt;. Manual entry in FreiData is therefore no longer necessary, as this process is completed during curation in the Git repository. Once a dataset prepared in this manner is complete and syntactically correct in FreiData, the data transfer  concludes with the registration of a DOI.&lt;/p&gt;
+&lt;h2&gt;Workflow control via GitLab tags&lt;/h2&gt;
+&lt;p&gt;For researchers, the advantage of such a publication process is that they can use GitLab for data acquisition and trigger the publication simply by attributing a tag. Every step is documented in GitLab. This procedure, developed within DataPLANT, is to be adopted by the University of Freiburg, which also operates a GitLab instance on its own resources and provides a publication platform for research data via FreiData.&lt;/p&gt;
+&lt;p&gt;In the case of the &amp;quot;QUINOA DIVERSITY&amp;quot; project presented here, the dataset is used in a paper that has been published in parallel under the DOI: https://doi.org/10.3390/plants11030323.&lt;/p&gt;
+&lt;p&gt;The University of Freiburg&#39;s goal is to utilize this publication pathway to maintain raw data—from the initial acquisition (see the reproducibility of individual steps in Git) to the final publication on FreiData—as immutable data objects within a transparent data flow. This fulfills the commitment to Freiburg&#39;s Open Science Policy to provide researchers at the university with the open science-supporting services.&lt;/p&gt;
+&lt;p&gt;InvenioRDM is a crucial component of this publication process.&lt;/p&gt;
+</content>
+  </entry>
   <entry>
     <title>The UNESCO Open Science Platform: an open-source solution for research discovery and open science monitoring powered by InvenioRDM</title>
     <link href="https://inveniosoftware.org/blog/2026-11-25-the-unesco-open-science-platform-an-open-source-solution-for-research-discovery-and-open-science-monitoring-powered-by-inveniordm/" />

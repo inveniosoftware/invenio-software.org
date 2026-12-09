@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="invenio, library, framework, ils, research, data, multimedia, ir, institutional, repository, cern, foss, open, software, model, search, workflows, marc, marc21, python, api, doi, json, oai-pmh, orcid, openaire, rest, zenodo, cds, flask">
+    <meta name="generator" content="Eleventy v3.1.2">
+    <title>Automated publication workflow from GitLab to InvenioRDM - inveniosoftware.org</title>
+    <meta property="og:title" content="Automated publication workflow from GitLab to InvenioRDM">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="">
+    <meta property="og:url" content="/blog/2026-12-09-publication-workflow-gitlab-inveniordm/">
+    <meta property="og:site_name" content="Invenio">
+    <meta property="og:description" content="Powering Open Science">
+    <link rel="icon" href="/assets/images/favicon.ico">
+    <link rel="canonical" href="/blog/2026-12-09-publication-workflow-gitlab-inveniordm/">
+    <link rel="alternate" type="application/atom+xml" title="Invenio Blog Feed" href="/feed.xml">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600|Oswald|Source+Code+Pro:400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
+  </head>
+  <body>
+    
+<section class="header-section ">
+  <div class="cover-image">
+    
+<header class="header-nav">
+  <nav class="navbar navbar-fixed-top invenio-navbar">
+    <div class="container">
+      <!-- Brand and toggle get grouped for better mobile display -->
+      <div class="navbar-header">
+        <button class="navbar-toggle collapsed" type="button" data-toggle="collapse" data-target="#inv-navbar-collapse" aria-controls="inv-navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+          <span class="icon-bar"></span>
+        </button>
+        <a href="/" class="navbar-brand">
+          <img src="/assets/images/logo-invenio-white.svg" alt="Invenio logo" title="Invenio logo" class="icon-contact">
+        </a>
+      </div>
+
+      <!-- Collect the nav links, forms, and other content for toggling -->
+      <div class="collapse navbar-collapse" id="inv-navbar-collapse">
+        <ul class="nav navbar-nav navbar-right">
+
+            
+            
+
+            
+            
+            
+            
+            
+              <li><a href="/">Home</a></li>
+            
+
+            
+            
+
+            
+            
+            
+            
+            
+              <li class="dropdown-submenu">
+                <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                  <span class="nav-label">Products</span>
+                  <span class="caret"></span>
+                </a>
+                <ul class="dropdown-menu">
+                  
+                    <li><a href="/products/rdm/">InvenioRDM</a></li>
+                  
+                    <li><a href="/products/ils/">InvenioILS</a></li>
+                  
+                    <li><a href="/products/framework/">Invenio Framework</a></li>
+                  
+                </ul>
+              </li>
+            
+
+            
+            
+
+            
+            
+            
+            
+            
+              <li><a href="/showcase/">Showcase</a></li>
+            
+
+            
+            
+
+            
+            
+            
+            
+            
+              <li class="dropdown-submenu">
+                <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                  <span class="nav-label">Community</span>
+                  <span class="caret"></span>
+                </a>
+                <ul class="dropdown-menu">
+                  
+                    <li><a href="/getinvolved/">Get Involved</a></li>
+                  
+                    <li><a href="/events/">Events & Training</a></li>
+                  
+                    <li><a href="/support/">Hosting & Support</a></li>
+                  
+                    <li><a href="/governance/">Governance</a></li>
+                  
+                    <li><a href="/maintainers/">Maintainers</a></li>
+                  
+                    <li><a href="/people/">People</a></li>
+                  
+                </ul>
+              </li>
+            
+
+            
+            
+
+            
+            
+            
+            
+            
+              <li><a href="/documentation/">Docs</a></li>
+            
+
+            
+            
+
+            
+            
+            
+            
+            
+              <li><a class="active-menu" href="/blog/">Blog</a></li>
+            
+
+            
+            
+
+            
+            
+            
+            
+            
+              <li><a href="https://invenio-talk.web.cern.ch/">Talk</a></li>
+            
+
+            
+            
+
+            
+            
+            
+            
+            
+              <li><a href="/about/">About</a></li>
+            
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+    <div class="container">
+      <div class="row centered">
+        <div class="col-12">
+          
+          <div class="header-section-title">
+            
+            <h1>Invenio Blog</h1>
+            <p class="sub-title">Follow news and updates from the Invenio community</p>
+            
+          </div>
+          
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+
+    <main tabindex="-1" id="main-content">
+    
+<section id="blog-post-content-section" class="section-content-light-bg">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-8 col-xs-12 block-center">
+          <div class="blog-back-button">
+  <a href="/blog">Back</a>
+</div>
+<div class="blog-post blog-post-frame">
+  <header class="post-header">
+    <h2 class="post-title">Automated publication workflow from GitLab to InvenioRDM</h2>
+    <div class="post-meta">
+      <i class="fa fa-users text-muted"></i>
+      <span class="author"></span>
+      <i class="fa fa-calendar text-muted"></i>
+      <span>Dec 9, 2026</span>
+      <i class="fa fa-tags text-muted"></i>
+      <span><span class="label label-primary label-tag">InvenioRDM</span><span class="label label-primary label-tag">ShowCase</span></span>
+      <div class="pt-4"> 
+        <i class="fa fa-external-link text-muted"></i>
+        <a href="https://doi.org/10.63517/8g1jw-ex255" target="_blank" rel="noopener noreferrer">https://doi.org/10.63517/8g1jw-ex255</a>
+      </div>
+    </div>
+  </header>
+  <article class="post-content">
+    <p><img src="/assets/images/blog-posts/2026-12-09_GitLab-Header.png" alt="Project information in GitLab"></p>
+<p>The NFDI consortium DataPLANT uses InvenioRDM for the automated publication of research data. DataPLANT focuses on the automated processing of research data; thanks to the interfaces provided by InvenioRDM, data flows can be established that originate from Git  repositories.</p>
+<h2>The project</h2>
+<p>The connection to GitLab is exemplified by the research project &quot;QUINOA DIVERSITY – Quinoa Phenotypic and Genotypic Diversity for Yield and Composition.&quot; In this repository, a data template is used to collect and curate raw data from field studies over time.</p>
+<p><img src="/assets/images/blog-posts/2026-12-09_Data-overview.png" alt="Data overview"></p>
+<p>One of Git’s core features is tracking changes in chains of strings. Originating from software development, this is a key factor in the success of open-source projects such as Linux. It allows for the meticulous tracking of who contributed what to a project, and when. This requirement applies analogously to research data, which must be handled according to good scientific practice. GitLab is one implementation for this versioning solution that can be operated using an institution's own resources. It features a web interface with additional functions that allows tasks to be distributed and further automated using tags.</p>
+<p>In the case of the &quot;QUINOA DIVERSITY&quot; project, a tag was used to document in a machine-readable format whether a data collection has been curated and is therefore suitable for publication. A script stored in the repository evaluates this tag and uses it as a trigger for an  automated transfer. This automated processing is referred to by GitLab as &quot;CI/CD,&quot; which stands for &quot;continuous integration / continuous development.&quot; This feature also originates from the world of software development. With such automated test and deployment processes, software  packages can be rolled out from Git repositories.</p>
+<p>In the case of &quot;QUINOA DIVERSITY,&quot; however, it is not a piece of software being pushed to production, but rather a data package that is checked for consistency via automated tests and transferred to FreiData. There, the package is received via the API along with metadata, which are then used to create a record in <a href="https://freidata.uni-freiburg.de/">FreiData</a>. Manual entry in FreiData is therefore no longer necessary, as this process is completed during curation in the Git repository. Once a dataset prepared in this manner is complete and syntactically correct in FreiData, the data transfer  concludes with the registration of a DOI.</p>
+<h2>Workflow control via GitLab tags</h2>
+<p>For researchers, the advantage of such a publication process is that they can use GitLab for data acquisition and trigger the publication simply by attributing a tag. Every step is documented in GitLab. This procedure, developed within DataPLANT, is to be adopted by the University of Freiburg, which also operates a GitLab instance on its own resources and provides a publication platform for research data via FreiData.</p>
+<p>In the case of the &quot;QUINOA DIVERSITY&quot; project presented here, the dataset is used in a paper that has been published in parallel under the DOI: https://doi.org/10.3390/plants11030323.</p>
+<p>The University of Freiburg's goal is to utilize this publication pathway to maintain raw data—from the initial acquisition (see the reproducibility of individual steps in Git) to the final publication on FreiData—as immutable data objects within a transparent data flow. This fulfills the commitment to Freiburg's Open Science Policy to provide researchers at the university with the open science-supporting services.</p>
+<p>InvenioRDM is a crucial component of this publication process.</p>
+
+  </article>
+</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    </main>
+
+    <footer>
+  <!-- hero footer -->
+  <div class="contact-section section-content-dark-bg">
+    <div class="container">
+      <div class="row">
+        <!-- first col -->
+        <div class="col-md-6 footer-logo-centered">
+          <a href="/">
+            <img src="/assets/images/logo-invenio-white.svg" alt="Invenio logo" title="Invenio logo" class="icon-contact">
+          </a>
+        </div>
+        <!-- second col -->
+        <div class="col-md-2">
+          <h3 class="contact-title">Products</h3>
+          <table class="contact-list">
+            <tbody>
+              <tr>
+                <td><a href="/products/rdm/">InvenioRDM</a></td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="/products/ils/">InvenioILS</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="/products/framework/">Invenio Framework</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="/#products">Get Started</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="/showcase/">Examples</a>
+                </td>
+              </tr>
+              <tr>
+                <td><a href="/about/">About</a></td>
+              </tr>
+              <tr>
+                <td><a href="/about#logos">Logos</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <!-- third col -->
+        <div class="col-md-2">
+          <h3 class="contact-title">Community</h3>
+          <table class="contact-list">
+            <tbody>
+              <tr>
+                <td><a href="/products/rdm/roadmap/">Roadmap</a></td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="/getinvolved/">Get Involved</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="/events/">Events & Training</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="/support/">Hosting & Support</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="/governance/">Governance</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="/people/">People</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <!-- fourth col -->
+        <div class="col-md-2">
+          <h3 class="contact-title">Keep in touch</h3>
+          <table class="contact-list">
+            <tbody>
+              <tr>
+                <td>
+                  <a href="https://github.com/inveniosoftware">GitHub</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="https://discord.gg/8qatqBC">Chatroom</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="https://invenio-talk.web.cern.ch">Talk</a>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <a href="https://newsletter.inveniosoftware.org/subscription/form">Newsletter</a>
+                </td>
+              </tr>
+              <tr>
+                <td><a href="/feed.xml">Blog Feed</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- /end hero footer -->
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12 centered">
+          <span>Copyright &copy; 2016-2026 CERN &amp; contributors. Icons by <a href="http://fontawesome.io/">Font Awesome</a> and <a href="https://icons8.com/">Icons8</a>. Text is licensed under Creative Commons Attribution 4.0 International.<br>
+        </span></div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+    <!-- Matomo -->
+<script>
+    var _paq = window._paq = window._paq || [];
+    /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+    _paq.push(['trackPageView']);
+    _paq.push(['enableLinkTracking']);
+    (function() {
+      var u="https://webanalytics.web.cern.ch/";
+      _paq.push(['setTrackerUrl', u+'matomo.php']);
+      _paq.push(['setSiteId', '233']);
+      var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+      g.async=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+    })();
+</script>
+<!-- End Matomo Code -->
+
+
+    <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+    <script async="" defer="" src="https://buttons.github.io/buttons.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ekko-lightbox/4.0.1/ekko-lightbox.min.js"></script>
+    <script>
+      //Main navigation scroll spy for shadow
+      $(window).scroll(function() {
+        var y = $(window).scrollTop();
+        if (y > 0) {
+          $(".invenio-navbar").addClass('invenio-navbar-not-top');
+        } else {
+          $(".invenio-navbar").removeClass('invenio-navbar-not-top');
+        }
+      });
+  </script>
+  </body>
+</html>
